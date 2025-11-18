@@ -32,10 +32,30 @@ yarn-error.*
 
 # local env files
 .env*.local
+.env
+.env.development
+.env.staging
+.env.production
 
 # typescript
 *.tsbuildinfo
 
+# testing
+coverage/
+*.lcov
+
+# eslint
+.eslintcache
+
 # generated native folders
 /ios
 /android
+
+# EAS
+.eas/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
